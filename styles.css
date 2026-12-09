@@ -27,7 +27,7 @@ body {
     min-height: 100vh;
     margin: 0;
 }
-#coin-title, #dice-title{
+#coin-title, #dice-title, #list-title{
     color: #eb6f92;
 }
 #coin-btn, #dice-btn, #list-btn{
