@@ -1,0 +1,66 @@
+body {
+    font-family: "JetBrains Mono", monospace;
+}
+
+button, select, textarea {
+    font-family: inherit;
+}
+main{
+    text-align: center;
+}
+#result {
+    height: 80px;            /* reserved space, stays even when empty */
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: center; /* centre the text horizontally */
+    align-items: center;     /* centre the text vertically */
+    font-size: 48px;
+    font-weight: bold;
+    color: #eee;
+}
+body {
+    background: #1e1e2e;
+    color: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+#coin-title, #dice-title{
+    color: #eb6f92;
+}
+#coin-btn, #dice-btn, #list-btn{
+    padding: 24px 48px;
+    font-size: 24px;
+    color: white;
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 16px;
+    cursor: pointer;
+}
+#dice-opt{
+    padding: 24px 48px;
+    font-size: 24px;
+    color: white;
+    background: #1e1e2e;
+    border: 2px solid white;
+    border-radius: 16px;
+    cursor: pointer;
+}
+#list-opt {
+    width: 320px;
+    max-width: 100%;
+    padding: 16px;
+    font-size: 20px;
+    font-family: inherit;
+    color: white;
+    background: transparent;
+    border: 2px solid white;
+    border-radius: 16px;
+    resize: none;
+    margin-bottom: 16px;
+}
+#list-opt::placeholder {
+    color: #aaa;
+}
